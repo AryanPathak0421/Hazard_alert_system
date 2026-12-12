@@ -3,6 +3,8 @@ from flask_cors import CORS
 from model import predict_hazard
 import os
 
+import utils.transport
+import utils.session
 app = Flask(__name__)
 
 # Configure CORS to allow requests from your frontend
